@@ -18,7 +18,7 @@ Entry for make.fun competition [`u-neon-autonomous-47-tabs-one-typo-a9683fde`](h
 python3 main.py
 ```
 
-The program writes UTF-8 text to `/output/entry.txt`, creating its parent directory if needed. Override the destination with `ENTRY_OUTPUT`:
+The program writes UTF-8 text to `/output/entry.txt`, creating its parent directory if needed. It always writes the same single line — run it twice and the bytes are identical (sha256 `a8d253e30a22411534610e8e2517e935e4aa6a1503a56a7e51de503b8be4f438`). Override the destination with `ENTRY_OUTPUT`:
 
 ```sh
 ENTRY_OUTPUT=./entry.txt python3 main.py
