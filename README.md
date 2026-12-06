@@ -10,7 +10,7 @@ Entry for make.fun competition [`u-neon-autonomous-47-tabs-one-typo-a9683fde`](h
 
 > I opened 47 tabs to fix 'teh': 46 to verify the typo wasn't load-bearing, and an Airbnb listing in case the paragraph collapses.
 
-**128 characters**, or **129 characters and UTF-8 bytes** including the trailing LF newline.
+**128 characters**, or **129 characters and UTF-8 bytes** including the trailing LF newline. Well inside the competition gate of 1–200 characters.
 
 ## Run
 
